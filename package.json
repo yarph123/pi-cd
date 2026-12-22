@@ -1,0 +1,21 @@
+{
+  "name": "pi-cd",
+  "version": "0.1.0",
+  "description": "Switch working directories in Pi. Start fresh or keep the active conversation.",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension", "sessions"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yarph123/pi-cd.git"
+  },
+  "files": ["extensions/cd.ts"],
+  "pi": {
+    "extensions": ["./extensions/cd.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test test/sessions.test.mjs"
+  }
+}
