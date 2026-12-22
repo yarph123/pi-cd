@@ -62,3 +62,7 @@ pi remove git:github.com/yarph123/pi-cd
 ```
 
 Run `/reload` or restart Pi. Removing the extension does not delete your saved conversations.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
